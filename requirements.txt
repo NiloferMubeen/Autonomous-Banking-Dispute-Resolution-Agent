@@ -1,0 +1,16 @@
+langchain
+langchain-core
+langchain-groq
+langchain-community
+langchain-chroma
+langchain-huggingface
+langchain-text-splitters
+langgraph
+chromadb
+sentence-transformers
+pypdf
+pydantic
+python-dotenv
+pandas
+streamlit
+jupyter
